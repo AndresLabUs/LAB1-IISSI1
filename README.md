@@ -1,4 +1,3 @@
-# LAB1-IISSI1
 DROP TABLE IF EXISTS Grades;
 DROP TABLE IF EXISTS GroupsStudents;
 DROP TABLE IF EXISTS Students;
@@ -6,6 +5,10 @@ DROP TABLE IF EXISTS Groups;
 DROP TABLE IF EXISTS Subjects;
 DROP TABLE IF EXISTS Degrees;
 
+-- opción heavy
+DROP DATABASE if EXISTS gradosdb;
+CREATE DATABASE if NOT EXISTS gradosdb;
+USE gradosdb;
 
 DROP TABLE IF EXISTS Degrees;
 
@@ -79,4 +82,24 @@ CREATE TABLE Grades(
 	FOREIGN KEY (studentId) REFERENCES Students (studentId),
 	FOREIGN KEY (groupId) REFERENCES Groups (groupId)
 );
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
